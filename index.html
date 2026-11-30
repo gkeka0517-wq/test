@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>folio — 인터랙티브 미디어</title>
+    <meta
+      name="description"
+      content="화면, 공간, 소리를 잇는 인터랙티브 작업 포트폴리오."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+    <header class="site-header" id="top">
+      <a class="logo" href="#top" aria-label="포트폴리오 처음으로">folio<span>.</span></a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="menu-toggle-label">메뉴</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주요">
+        <a href="#work">작업</a>
+        <a href="#contact">연락</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Interactive Media · Seoul</p>
+          <h1>움직임으로<br />남기는 기록</h1>
+          <p class="lede">
+            화면, 공간, 소리를 잇는 작업을 합니다. 작은 제스처가 하나의 장면이
+            되는 순간을 설계합니다.
+          </p>
+          <a class="text-link" href="#work">선택한 작업 보기</a>
+        </div>
+        <figure class="hero-figure">
+          <img
+            src="hero.jpg"
+            alt="오후의 빛이 길게 드는 조용한 갤러리 내부"
+            width="1600"
+            height="900"
+          />
+        </figure>
+      </section>
+
+      <section class="work" id="work">
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2>최근 프로젝트</h2>
+        </div>
+        <ul class="cards">
+          <li>
+            <article class="card">
+              <div class="card-visual visual-sound" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="card-body">
+                <p class="card-index">01 — Web / Sound</p>
+                <h3>잔향</h3>
+                <p>
+                  도시의 소음을 지도 위에 쌓는 웹 사운드 작업. 마우스가 머무는
+                  골목마다 다른 잔향이 깔립니다.
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <div class="card-visual visual-light" aria-hidden="true"></div>
+              <div class="card-body">
+                <p class="card-index">02 — Installation</p>
+                <h3>접힌 빛</h3>
+                <p>
+                  책장을 넘기는 손짓으로 조명이 바뀌는 리딩 설치. 문장과 빛이
+                  같은 속도로 움직입니다.
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <div class="card-visual visual-type" aria-hidden="true">
+                <span>하루</span>
+                <span>결</span>
+              </div>
+              <div class="card-body">
+                <p class="card-index">03 — Typography</p>
+                <h3>하루의 결</h3>
+                <p>
+                  하루의 기분을 한 줄의 글자로 남기는 타이포 실험. 입력한 문장이
+                  결의 방향과 굵기를 바꿉니다.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>다음 작업을<br />이야기해 주세요</h2>
+          <p>
+            협업, 전시, 수업 프로젝트 모두 환영합니다. 이름과 이메일, 하고 싶은
+            이야기를 남겨 주세요.
+          </p>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">이름</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <p class="error" id="name-error" hidden>이름을 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label for="email">이메일</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+            <p class="error" id="email-error" hidden>
+              이메일 형식을 확인해 주세요.
+            </p>
+          </div>
+          <div class="field">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="error" id="message-error" hidden>
+              메시지를 입력해 주세요.
+            </p>
+          </div>
+          <button class="submit" type="submit">보내기</button>
+          <p class="form-note" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>folio.</p>
+      <p>서울에서 만드는 인터랙티브 작업</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
